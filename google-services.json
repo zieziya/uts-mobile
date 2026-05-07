@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "202118886855",
+    "project_id": "weatherapp-43711",
+    "storage_bucket": "weatherapp-43711.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202118886855:android:bee91fcc7fda4a2b0b95e2",
+        "android_client_info": {
+          "package_name": "ziya.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK7cFyWGIfDobvJC6Q28Njj_DZzLZK7wM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
